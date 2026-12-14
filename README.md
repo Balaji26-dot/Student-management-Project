@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 📚 Student Management System — *Beginner-Friendly Java Spring Boot Project*
 
 This is a **complete beginner-friendly** web application built with **Java, Spring Boot, Thymeleaf**, and an in-memory **H2 database**.
@@ -79,3 +80,6 @@ student-crud/
 - Data is stored temporarily using an in-memory H2 database.
 - To use MySQL/PostgreSQL in the future, update your application.properties.
 
+=======
+# Student-management-Project
+>>>>>>> 35443e27bdd7efcf372be0e7227cb90bcf0139bc
